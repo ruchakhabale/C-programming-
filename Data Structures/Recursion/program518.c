@@ -1,3 +1,4 @@
+// Issue unresolved here
 #include<stdio.h>
 
 void Display(int iNo)
@@ -5,7 +6,7 @@ void Display(int iNo)
     if( iNo != 0 )
     {
         printf("Jay Ganesh... %d\n",iNo);
-        Display(iNo--); // Issue
+        Display(iNo--);              // Issue
     }
 }
 
