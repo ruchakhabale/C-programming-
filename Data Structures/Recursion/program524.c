@@ -1,6 +1,3 @@
-// 4
-// 4+3+2+1 = 10
-
 #include<stdio.h>
 
 int Summation(int iNo)
