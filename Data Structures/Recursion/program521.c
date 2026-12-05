@@ -1,9 +1,3 @@
-// 4
-// 1 + 2 + 3 + 4 = 10
-
-// 7
-// 1 + 2 + 3 + 4 + 5 + 6 + 7 = 28
-
 #include<stdio.h>
 
 int Summation(int iNo)
