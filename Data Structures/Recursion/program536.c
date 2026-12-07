@@ -1,6 +1,3 @@
-// 5678
-//  8   7   6   5   
-
 #include<stdio.h>
 
 int Summation(int iNo)
