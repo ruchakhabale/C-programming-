@@ -43,11 +43,11 @@ void InsertFirst(PPNODE first, int iNo)
     newn->data = iNo;
     newn->next = NULL;
 
-    if(*first == NULL)  // LL is empty
+    if(*first == NULL)  
     {
         *first = newn;
     }
-    else                // LL contains atleast 1 node
+    else                
     {
         newn->next = *first;
         *first = newn;
